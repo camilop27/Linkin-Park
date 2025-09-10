@@ -1,0 +1,218 @@
+@charset "utf-8";
+* {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+html {
+	font-size: 14px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #fff;
+	background-image: url(img/background.jpg);
+	background-position: center center;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+#contenedor {
+    width: 90vw;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #121212;
+    height: 300vh;
+}
+#contenedor header {
+    width: 90vw;
+    height: 10vh;
+    background-color: #000; 
+    font-size: 1rem;
+    z-index: 10;
+    position: fixed;
+	top: 0px;
+}
+#logo {
+    width: 20vw;
+    height: 10vh;
+    float: left;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(img/logo.png);
+    background-size: contain;
+}
+#contenedor header nav {
+    width: 70vw;
+    height: 10vh;
+    float: left;    
+}
+header nav ul {
+	list-style-type: none;
+}
+nav ul li {
+	width: calc(70vw / 3);
+	height: 10vh;
+	float: left;
+	text-align: center;
+	line-height: 10vh;
+}
+ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+ul li a:hover {
+    color: #FF3B3B; 
+}
+
+#contenedor main {
+	width: 90vw;
+	height: 100vh;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-image: url(img/article.jpg);
+	background-size: cover;
+	float: left;
+	text-align: center;
+	padding-top: 10vh;
+}
+#contenedor main article {
+	font-size: 1.5rem;
+	padding: 5vh;
+	text-align: center;
+	background-color: rgba(0,0,0,0.64);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 90vw;
+	height: 90vh;
+}
+
+
+#sec1 {
+	width: 90vw;
+	margin: 0 auto;
+	background-color: #000;
+	color: #fff;
+	text-align: center;
+	padding: 5vh 0;
+	height: 100vh;
+	display: block;
+	float: left;
+}
+
+#sec1 h2 {
+  font-size: 3rem;
+  margin-bottom: 5vh;
+  color: #FF3B3B; /* rojo LP */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+#sec2 {
+	width: 90vw;
+	min-height: 100vh;
+	background-color: #000;
+	color: #fff;
+	text-align: center;
+	padding: 5vh 0;
+	display: block;
+	float: left;
+}
+
+#sec2 h2 {
+	font-size: 3rem;
+	margin-bottom: 5vh;
+	color: #FF3B3B; /* rojo Linkin Park */
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
+
+
+
+#contenedor footer {
+    width: 100%;
+    height: 10vh;
+    background-color: #000!important;
+    float: left;
+    font-size: 1rem;
+    text-align: center;
+    line-height: 10vh;
+}
+.discos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2vw;
+  justify-items: center;
+}
+
+.disco {
+	width: 275px;
+	height: 275px;
+	background-color: #111;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	display: flex;
+	flex-direction: column;
+}
+
+.disco:hover {
+    background-color: #111;
+    transform: scale(1.05);
+}
+
+
+.disco img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   
+  display: block;
+}
+
+.disco p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  color: #fff;
+  background: none;    
+}
+.sup_2 {
+	float: left;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	display: table-cell;
+	vertical-align: middle;
+	text-align: center;
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);  
+  gap: 2vw;
+  justify-items: center;
+  align-items: center;
+  padding: 3vh 0;
+}
+
+.foto {
+  width: 40vw;
+  height: 40vh;
+  background-color: #111;
+  border: 2px solid #FF3B3B;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ajusta imagen al recuadro */
+  display: block;
+}
+
+.foto:hover {
+	transform: scale(1.05);
+	box-shadow: 0 0;
+	-webkit-box-shadow: 0 0;
+}
